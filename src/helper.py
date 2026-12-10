@@ -103,5 +103,3 @@ def answer_query(query:str):
     
     except Exception as e:
         logging.info(f"exception occured ie : {e}")
-
-answer_query("Explain the initiate_data_transformation function in detail.")
